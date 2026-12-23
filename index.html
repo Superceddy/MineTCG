@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17251c" />
+    <meta name="description" content="Mine TCG – Sammle, entdecke und spiele." />
+    <title>Mine TCG</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Mine TCG Startseite"><span class="brand-mark">M</span><span>MINE <b>TCG</b></span></a>
+        <nav class="main-nav" aria-label="Hauptnavigation">
+          <button class="nav-link active" data-page="home">Start</button>
+          <button class="nav-link" data-page="collection">Sammlung</button>
+          <button class="nav-link" data-page="boosters">Booster</button>
+          <button class="nav-link" data-page="battle">Kämpfe</button>
+        </nav>
+        <div class="profile-chip"><span class="profile-dot"></span><span>Spieler</span></div>
+      </header>
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="spark"></span> DEIN ABENTEUER BEGINNT</div>
+            <h1>Werde zur<br /><span>Legende.</span></h1>
+            <p>Sammle Kreaturen, entdecke seltene Karten und stelle dein Team zusammen. Deine Welt. Deine Sammlung. Dein Mine TCG.</p>
+            <div class="hero-actions">
+              <button class="primary-btn" data-page="collection">Sammlung ansehen <span>→</span></button>
+              <button class="secondary-btn" data-page="boosters">Booster entdecken</button>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Dekorative Minecraft-inspirierte Landschaft">
+            <div class="sun"></div><div class="floating-cube cube-one"></div><div class="floating-cube cube-two"></div>
+            <div class="mountain back"></div><div class="mountain front"></div>
+            <div class="grass-platform"><div class="grass-top"></div><div class="dirt"></div></div>
+            <div class="pixel-crystal">✦</div>
+            <div class="art-caption">OVERWORLD<br /><small>BIOME #001</small></div>
+          </div>
+        </section>
+        <section class="section-heading">
+          <div><div class="eyebrow">SCHNELLZUGRIFF</div><h2>Was möchtest du tun?</h2></div>
+          <span class="tiny-note">DEIN SPIEL · DEIN TEMPO</span>
+        </section>
+        <section class="feature-grid">
+          <button class="feature-card collection-card" data-page="collection">
+            <span class="card-icon">▦</span><span class="feature-kicker">DEINE KARTEN</span><strong>Sammlung</strong><span class="feature-desc">Sieh dir deine entdeckten Karten an.</span><span class="feature-arrow">↗</span>
+          </button>
+          <button class="feature-card booster-card" data-page="boosters">
+            <span class="card-icon">✧</span><span class="feature-kicker">NEUE ENTDECKUNGEN</span><strong>Booster öffnen</strong><span class="feature-desc">Finde heraus, was sich darin verbirgt.</span><span class="feature-arrow">↗</span>
+          </button>
+          <button class="feature-card battle-card" data-page="battle">
+            <span class="card-icon">⚔</span><span class="feature-kicker">ZEIG WAS DU KANNST</span><strong>Kämpfe</strong><span class="feature-desc">Bereite dich auf kommende Duelle vor.</span><span class="feature-arrow">↗</span>
+          </button>
+        </section>
+        <section id="page-panel" class="page-panel" hidden aria-live="polite"></section>
+      </main>
+      <footer><span>© 2026 MINE TCG</span><span>Ein Fanprojekt · Nicht offiziell mit Minecraft verbunden</span><span>BUILD 0.1 · TESTVERSION</span></footer>
+    </div>
+    <script type="module" src="/src.js"></script>
+  </body>
+</html>
